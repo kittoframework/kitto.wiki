@@ -4,6 +4,10 @@ For documentation of specific modules, see [here](https://hexdocs.pm/kitto/api-r
 
 ![supervision-tree](http://i.imgur.com/uTvAI7Y.png)
 
+This image is obtained for the `application` tab of [observer](http://erlang.org/doc/man/observer.html).
+
+Remember that you can start observer using `:observer.start` in an `iex` session.
+
 ### [notifier_sup](https://hexdocs.pm/kitto/Kitto.Notifier.html)
 
 Is the process supervising:
