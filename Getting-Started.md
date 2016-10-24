@@ -36,7 +36,7 @@ The dashboard created with the installer comes with 2 sample dashboards.
 
 The directory setup is:
 
-* `assets` — All your js,stylesheets to be used in your dashboards. Consult `webpack.config.js` to see hwo they're loaded. 
+* `assets` — All your js,stylesheets to be used in your dashboards. Consult `webpack.config.js` to see how they're loaded. 
 * `dashboards` — One .html.eex file for each dashboard.
 * `jobs` — Definitions on data retrieval actions. Their role is to provide data for the widgets.
 * `lib` — Elixir modules to be used by your jobs.
