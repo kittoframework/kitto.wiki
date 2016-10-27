@@ -31,8 +31,8 @@ Changes made to your assets will be reflected immediately by [Webpacks' hot-modu
 
 The dashboard created with the installer comes with 2 sample dashboards.
 
-* http://localhost:4000/dashboards/sample (Showcases various widgets)
-* http://localhost:4000/dashboards/jobs (Displays internal stats about jobs)
+* [http://localhost:4000/dashboards/sample](http://localhost:4000/dashboards/sample) (Showcases various widgets)
+* [http://localhost:4000/dashboards/jobs](http://localhost:4000/dashboards/jobs) (Displays internal stats about jobs)
 
 The directory setup is:
 
