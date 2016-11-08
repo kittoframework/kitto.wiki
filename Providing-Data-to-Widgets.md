@@ -2,6 +2,8 @@ The usual way to feed your widgets with data is to [broadcast](https://hexdocs.p
 
 See: https://github.com/kittoframework/kitto#jobs on how to define jobs.
 
+### Updating using HTTP POST
+
 Alternatively for you can use HTTP `POST` to `wigdets/:id` where `:id` is what you have set
 as `data-source` in your widget.
 
