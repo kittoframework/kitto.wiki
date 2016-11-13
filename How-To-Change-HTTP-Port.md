@@ -1,5 +1,5 @@
 The default HTTP port is `4000`.
-You can specify an different port with any of the following ways:
+You can specify a different port with any of the following ways:
 
 #### Via a command-line Erlang option:
 
