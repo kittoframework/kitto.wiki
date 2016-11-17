@@ -1,5 +1,7 @@
 You can have a look at the [demo dashboard code](https://github.com/kittoframework/demo/tree/heroku) deployed at Heroku at https://kitto.herokuapp.com
 
+A dashboard generated via `mix kitto.new <dashboard_name>` creates all files necessary to deploy to Heroku.
+
 Use [heroku-buildpack-elixir](https://github.com/HashNuke/heroku-buildpack-elixir)
 to manage Elixir/OTP installation, mix dependencies and compilation.
 
@@ -10,6 +12,14 @@ heroku create --buildpack "https://github.com/HashNuke/heroku-buildpack-elixir.g
 ```
 
 > Given you're using git for your dashboard, this command will create a `heroku` remote
+
+#### Add nodejs buildpack
+
+Nodejs is required for the js/scss files to be compiled by webpack.
+
+```shell
+heroku buildpacks:add heroku/nodejs
+```
 
 More info about deploying with git: https://devcenter.heroku.com/articles/git
 
@@ -26,3 +36,5 @@ config :kitto,
 ```shell
 git push heroku master
 ```
+
+..and you're up and running!
