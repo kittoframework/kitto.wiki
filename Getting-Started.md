@@ -41,3 +41,10 @@ The directory setup is:
 * `jobs` — Definitions on data retrieval actions. Their role is to provide data for the widgets.
 * `lib` — Elixir modules to be used by your jobs.
 * `widgets` — All the html/scss/js for individual widgets.
+
+### Further Reading
+
+Below you can find a series of blog posts by @davejlong to help you make your first steps with Kitto.
+
+* [Writing Jobs](https://davejlong.com/2016/11/17/writing-jobs-for-kitto/)
+* [Writing Widgets](https://davejlong.com/2016/11/22/writing-widgets-for-kitto/)
