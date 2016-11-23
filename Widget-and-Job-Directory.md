@@ -1,0 +1,15 @@
+While work is being done on [#18](https://github.com/kittoframework/kitto/issues/18), here is a directory of widgets and jobs that can be downloaded to use in your dashboards. 
+
+*Note: These widgets are maintained by third party authors. If you have any issues, please contact them.*
+
+| Name | Description | Widget or Job? | Author |
+|---|---|---|---|
+| [JIRA](https://gist.github.com/davejlong/e2adb6e2f301672500d4b13e0a9a7de2) | A job for pulling issue lists and counts from JIRA | Both | [Dave Long](https://github.com/davejlong) |
+
+## How to contribute
+
+The easiest way to share a widget or job is to create a gist with the required files. Be sure to include a README with some instructions on how to use it. Bonus points for including pictures or a link to a live demo.
+
+The [JIRA plugin](https://gist.github.com/davejlong/e2adb6e2f301672500d4b13e0a9a7de2) is a great example.
+
+When you're ready, add your widget or job and a short description for it to the table above. Please keep the list in alphabetical order.
