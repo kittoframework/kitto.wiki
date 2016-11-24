@@ -12,3 +12,15 @@ config :kitto, assets_host: "127.0.0.1"
 # Change the binding port of the asset watcher server
 config :kitto, assets_port: 8080
 ```
+
+To have the asset server independently you can have Kitto backend started with:
+
+```bash
+iex -S mix
+```
+
+and webpack-dev-server with:
+
+```bash
+npm run start
+```
