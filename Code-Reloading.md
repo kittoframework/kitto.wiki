@@ -1,1 +1,25 @@
-WIP
+Kitto reloads code found under `lib` and `jobs` when you make changes in development.
+
+For the code reloading to work you need to have installed 
+a file watching backend according to your platform:
+
+* Mac [fsevent](https://github.com/thibaudgg/rb-fsevent)
+* Linux [inotify](https://github.com/rvoicilas/inotify-tools/wiki)
+* Windows [inotify-win](https://github.com/thekid/inotify-win)
+
+Starting you development server with `mix kitto.server` when you change
+a file, you should see in the console something like:
+
+```
+[info] Reloading job file: /home/projects/my-awesome-dashboard/jobs/gitlab.exs
+```
+
+Code reloading watches for changes only in development environment.
+
+To disable it completely, add:
+
+```
+# File: config/config.exs
+
+config :kitto, code_reload?: false
+```
