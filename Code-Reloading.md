@@ -23,3 +23,8 @@ To disable it completely, add:
 
 config :kitto, code_reload?: false
 ```
+
+Assets are watched by [webpack-dev-server](https://webpack.github.io/docs/webpack-dev-
+server.html), for configuration options, see: [customize asset watcher][asset-watcher].
+
+[asset-watcher]: https://github.com/kittoframework/kitto/wiki/Customize-Asset-Watcher
