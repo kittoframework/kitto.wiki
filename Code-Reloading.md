@@ -7,12 +7,22 @@ a file watching backend according to your platform:
 * Linux [inotify](https://github.com/rvoicilas/inotify-tools/wiki)
 * Windows [inotify-win](https://github.com/thekid/inotify-win)
 
+
 Starting you development server with `mix kitto.server` when you change
 a file, you should see in the console something like:
 
 ```
 [info] Reloading job file: /home/projects/my-awesome-dashboard/jobs/gitlab.exs
 ```
+
+If you see logging output like:
+
+```
+[error] backend port not found: :inotifywait
+```
+
+it means you have to install the appropriate backend for your OS (in this case `inotify-tools`).
+
 
 Code reloading watches for changes only in development environment.
 
