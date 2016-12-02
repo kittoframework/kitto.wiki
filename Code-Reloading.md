@@ -15,6 +15,9 @@ a file, you should see in the console something like:
 [info] Reloading job file: /home/projects/my-awesome-dashboard/jobs/gitlab.exs
 ```
 
+Deleting a job file will stop any jobs defined in the file and creating a file will
+register and start included jobs.
+
 If you see logging output like:
 
 ```
