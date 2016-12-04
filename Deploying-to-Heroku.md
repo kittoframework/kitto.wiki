@@ -38,3 +38,8 @@ git push heroku master
 ```
 
 ..and you're up and running!
+
+**Note**
+Until Kitto version 0.3.0 is released, you also have to follow some additional steps.
+
+Please read: [here](https://gist.github.com/cforcey/7ac218e34384b3383350b09abcc9ca15)
