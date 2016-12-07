@@ -10,6 +10,7 @@ mix kitto.install --gist 0209a4a80cee782e5cdbe11a1e9bc393
 
 | Name | Description | Widget or Job? | Author |
 |---|---|---|---|
+| [Forecast.io widget and job](https://gist.github.com/davejlong/229b76b15eae45ee9f5cc1e5d62a40eb) | A widget and job for displaying forecasts from Forecast.io | Both | [Dave Long](https://github.com/davejlong) |
 | [JIRA](https://gist.github.com/davejlong/e2adb6e2f301672500d4b13e0a9a7de2) | A job for pulling issue lists and counts from JIRA | Both | [Dave Long](https://github.com/davejlong) |
 
 ## How to contribute
