@@ -1,6 +1,6 @@
 While work is being done on [#18](https://github.com/kittoframework/kitto/issues/18), here is a directory of widgets and jobs that can be downloaded to use in your dashboards.
 
-Install widgets/job from a gist:
+## Install widgets/job from a gist
 
 ```shell
 mix kitto.install --gist 0209a4a80cee782e5cdbe11a1e9bc393
