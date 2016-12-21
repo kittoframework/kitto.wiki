@@ -22,8 +22,6 @@ For additional widgets, read [here](https://github.com/kittoframework/kitto/wiki
       </div>
 ```
 
-In 
-
 ## Clock
 
 ![clock-widget](http://i.imgur.com/oqsdiQF.png)
