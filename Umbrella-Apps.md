@@ -2,6 +2,8 @@ In this page you may find information about using Kitto in an umbrella environme
 
 ### Configuration
 
+For Kitto to know that your application is under an umbrella app structure, you have to add the following:
+
 ```
 config :kitto, otp_app: :name_of_your_app
 ```
