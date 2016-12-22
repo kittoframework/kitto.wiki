@@ -1,6 +1,22 @@
 This document contains changes required to overcome incompatibilities
 introduced between released versions.
 
+## 0.3.0 -> 0.3.2
+
+### Umbrella Apps Asset Serving on Production
+
+See: [#77](https://github.com/kittoframework/kitto/issues/77)
+ 
+Umbrella apps have to change their config/config.exs adding:
+    
+```
+config :kitto, otp_app: :name_of_your_app
+```
+    
+Example:
+    
+For a dashboard generated with `mix kitto.new photos` the value of `:otp_app` must be `:photos`
+
 ## 0.3.0 -> 0.3.1
 
 ### Error pages
