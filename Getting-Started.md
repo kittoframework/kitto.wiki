@@ -48,3 +48,9 @@ Below you can find a series of blog posts by @davejlong to help you make your fi
 
 * [Writing Jobs](https://davejlong.com/2016/11/17/writing-jobs-for-kitto/)
 * [Writing Widgets](https://davejlong.com/2016/11/22/writing-widgets-for-kitto/)
+
+### Open-Source Dashboards Built With Kitto
+
+* [kittoframework/demo](https://github.com/kittoframework/demo)
+* [AdvancedEnergyEconomy/voltmeter](https://github.com/AdvancedEnergyEconomy/voltmeter)
+* [cagedata/dashboard](https://github.com/cagedata/dashboard)
