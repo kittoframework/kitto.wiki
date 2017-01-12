@@ -1,5 +1,5 @@
-To enable [Plug.Debugger](https://hexdocs.pm/plug/Plug.Debugger.html) which presents errors occurring in the router
-like the image below: 
+To enable [Plug.Debugger](https://hexdocs.pm/plug/Plug.Debugger.html) which presents errors occurring in the router,
+like  in the image below: 
 
 ![aaaa](http://i.imgur.com/MdSzVWu.png)
 
