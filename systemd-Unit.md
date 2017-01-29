@@ -3,7 +3,7 @@ When deploying your Kitto dashboards to a Linux systemd enabled machine you'll w
 You can use the following as a sample to base yours:
 
 
-```toml
+```ini
 [Unit]
 Description=Kitto Server
 
