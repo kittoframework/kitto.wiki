@@ -20,8 +20,12 @@ Restart=on-failure
 WantedBy=multi-user.target
 ```
 
-Place your unit file at `/etc/systemd/system/kitto.service`
-You should also place any env variables at /etc/default/kitto
+Place your unit file at `/etc/systemd/system/kitto.service`.
+
+
+You should also place any env variables at `/etc/default/kitto`
+
+Sample `/etc/default/kitto`:
 
 ```bash
 MIX_ENV=prod
