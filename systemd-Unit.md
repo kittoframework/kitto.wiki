@@ -29,16 +29,22 @@ systemctl daemon-reload
 systemctl enable kitto.service
 ```
 
+Start the service using:
+
 ```bash
 systemctl start kitto
 ```
+
+Stop the service using:
 
 ```bash
 systemctl stop kitto
 ```
 
+Restart the service using:
+
 ```bash
-systemctl restart
+systemctl restart kitto
 ```
 
 You may then tail log of the running Kitto server using:
