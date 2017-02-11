@@ -5,3 +5,5 @@ If your're trying to create your first dashboard, please read [getting-started](
 Looking for additional widgets? Read: [here](https://github.com/kittoframework/kitto/wiki/Widget-and-Job-Directory).
 
 Have questions? Ask: [gitter.im/kittoframework](https://gitter.im/kittoframework/Lobby)
+
+Contributor? Read: [Develiping-Kitto](https://github.com/kittoframework/kitto/wiki/Developing-Kitto)
