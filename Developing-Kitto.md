@@ -2,7 +2,6 @@
 -> Work in progress <-
 ```
 
-
 This document is a guide for new contributors, it's aimed in making
 development easier and straightforward and document all important parts
 of the current release practices.
@@ -14,7 +13,8 @@ You are expected to be familiar with the technologies used in the project
 
 ## Where to ask for help
 
-If for any reason you get stuck, feel free to discuss on [gitter.im/kittoframework](https://gitter.im/kittoframework/Lobby).
+If for any reason you get stuck, feel free to discuss on 
+[gitter.im/kittoframework](https://gitter.im/kittoframework/Lobby).
 
 ## Structure of the project
 
@@ -108,21 +108,30 @@ mix test --only focus
 ### How to develop without Elixir installed on your system
 
 It's possible by manipulating the official Docker images
-(see: [dockerhub - kitto][https://hub.docker.com/r/zorbash/kitto/],
-[Dockerfile][https://github.com/kittoframework/demo/blob/master/Dockerfile]).
+(see: [dockerhub - kitto](https://hub.docker.com/r/zorbash/kitto/),
+[Dockerfile](https://github.com/kittoframework/demo/blob/master/Dockerfile)).
 
 We think it's more efficient to have Elixir installed.
 Read http://elixir-lang.org/install.html for instructions.
 
-To test Kitto on various Elixir versions we recommend using  https://github.com/asdf-vm/asdf-elixir.
+To test Kitto on various Elixir versions we recommend using https://github.com/asdf-vm/asdf-elixir.
 
 ## How to develop Kitto - Core JavaScript Library
+
+The core JavaScript Library consists of just 2 files:
+
+* [installer/templates/new/assets/javascripts/application.js][application.js]
+* [installer/templates/new/assets/javascripts/widget.js][widget.js]
+
+Until [#39][issue-39] is resolved, the most efficient way to try changes is to experiment from
+within a generated dashboard application. When you're happy with your
+changes create a pull request for the files above.
+
 
 ## How to develop and test Kitto - Widgets
 
 ## Releasing
 
-In this section we'll cover the steps necessary to release Kitto.
 
 ### How to release a new version of the installer
 
@@ -141,5 +150,10 @@ WIP
 * How to tag it
 * How to create the version bump commit
 
+* Upgrading: https://github.com/kittoframework/kitto/wiki/Upgrading-Guide
+
 [hexdocs]: https://hexdocs.pm/kitto/
 [kitto-repo]: https://github.com/kittoframework/kitto
+[application.js]: https://github.com/kittoframework/kitto/blob/master/installer/templates/new/assets/javascripts/application.js
+[widget.js]: https://github.com/kittoframework/kitto/blob/master/installer/templates/new/assets/javascripts/widget.js
+[issue-39]: https://github.com/kittoframework/kitto/issues/39#issuecomment-268273382)
