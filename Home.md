@@ -6,4 +6,4 @@ Looking for additional widgets? Read: [here](https://github.com/kittoframework/k
 
 Have questions? Ask: [gitter.im/kittoframework](https://gitter.im/kittoframework/Lobby)
 
-Contributor? Read: [Develiping-Kitto](https://github.com/kittoframework/kitto/wiki/Developing-Kitto)
+Contributor? Read: [Developing-Kitto](https://github.com/kittoframework/kitto/wiki/Developing-Kitto)
