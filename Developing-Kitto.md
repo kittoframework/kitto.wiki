@@ -188,13 +188,13 @@ To release a new version of the [Hex package][kitto-hex], follow these steps:
 
 The commit should contain changes to the following files:
 
-`mix.exs`: The version of the project is updated
+`mix.exs`: The version of the project is updated  
 `installer/mix.exs`: The version of the installer is updated
 
 > The version to the installer is bumped to match the one of the Hex
 > package even when the installer hasn't changed.
 
-`CHANGELOG.md`: An entry for the new version has to be added
+`CHANGELOG.md`: An entry for the new version has to be added  
 `README.md`: The installer archive installation command has to be updated
 
 
