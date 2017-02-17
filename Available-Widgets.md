@@ -10,7 +10,7 @@ Defaults to the lowercase name of the widget (eg for the "Text" widget, it is "t
 
 Read [providing-data-to-widgets](https://github.com/kittoframework/kitto/wiki/Providing-Data-to-Widgets) for info on how to send data to a widget.
 
-For additional widgets, read [here](https://github.com/kittoframework/kitto/wiki/Widget-and-Job-Directory).
+For additional (3rd party) widgets, read [here](https://github.com/kittoframework/kitto/wiki/Widget-and-Job-Directory).
 
 ```html
       <div class="widget-welcome"
