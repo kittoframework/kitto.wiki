@@ -1,7 +1,3 @@
-```
--> Work in progress <-
-```
-
 This document is a guide for new contributors, it's aimed in making
 development easier and straightforward and document all important parts
 of the current release practices.
@@ -130,30 +126,95 @@ changes create a pull request for the files above.
 
 ## How to develop and test Kitto - Widgets
 
-## Releasing
+We divide widgets in 2 categories, core and custom.
 
+You can browse a list of all available core widgets [here][core-widgets].
+
+#### Core Widgets
+
+They are intended to offer basic functionality for common tasks like
+displaying a simple meter or some text.
+
+Their source code is placed under the `widgets` directory upon the
+creation of a new dashboard application using `mix kitto.new <dashboard-name>`.
+
+To develop a new core widget you should implement it inside an existing
+dashboard application and then create a pull request to add it in
+`installer/templates/new/widgets/new-core-widget`. You should write
+documentation to be added in the available [core widgets][core-widgets] wiki for the widget.
 
 ### How to release a new version of the installer
 
-WIP
+The installer handles the creation of a new dashboard by exposing the following mix task:
 
-* Which files should be included
-* How to generate the archive
-* Make sure that the archive works
-* Place it in the repo (request access for the repo)
+```shell
+mix kitto.new <dashboard-name>
+```
+
+For the installer to be available, a user has to install the installer Mix archive.
+
+#### Create the archive
+
+From the kitto repository:
+
+```shell
+cd installer
+MIX_ENV=prod mix archive.build
+```
+
+This will create a file `kitto_new-X.Y.Z.ez` where X.Z.Y is the version number.
+
+#### Release the archive
+
+All releases are kept in the [archives repository][archives-repo].
+You can request for access to the repository at [gitter][gitter].
+
+You should add the new archive to the archives repo and commit with a
+message like [this one][archives-commit], keeping in mind to update the
+readme to point to the latest archive.
+
+You should make sure that the archive works and is installable using:
+
+```shell
+mix archive.install https://github.com/kittoframework/archives/raw/master/kitto_new-X.Y.Z.ez
+```
 
 ### How to release a new version of the Hex package
 
-WIP
+To release a new version of the [Hex package][kitto-hex], follow these steps:
 
-* Command to release it
-* How to tag it
-* How to create the version bump commit
+1. Make sure the tests are passing
+2. Create a release commit like [this one][release-commit]
 
-* Upgrading: https://github.com/kittoframework/kitto/wiki/Upgrading-Guide
+The commit should contain changes to the following files:
+
+`mix.exs`: The version of the project is updated
+
+`installer/mix.exs`:
+
+> The version to the installer is bumped to match the one of the Hex
+> package even when the installer hasn't changed.
+
+`CHANGELOG.md`: An entry for the new version has to be added
+`README.md`: The installer archive installation command has to be updated
+
+
+3. Document any introduced incompatibilities in the [upgrade guide][upgrade-guide]
+4. Push the package
+
+```shell
+mix hex.publish
+```
 
 [hexdocs]: https://hexdocs.pm/kitto/
 [kitto-repo]: https://github.com/kittoframework/kitto
 [application.js]: https://github.com/kittoframework/kitto/blob/master/installer/templates/new/assets/javascripts/application.js
 [widget.js]: https://github.com/kittoframework/kitto/blob/master/installer/templates/new/assets/javascripts/widget.js
 [issue-39]: https://github.com/kittoframework/kitto/issues/39#issuecomment-268273382)
+[core-widgets]: https://github.com/kittoframework/kitto/wiki/Available-Widgets
+[archives-repo]: https://github.com/kittoframework/archives
+[gitter]: https://gitter.im/kittoframework/Lobby
+[archives-commit]: https://github.com/kittoframework/archives/commit/f56502523e0c1d9b274b8e96bcd0d0ab8e4bee02
+[kitto-hex]: https://hex.pm/packages/kitto
+[release-commit]: https://github.com/kittoframework/kitto/commit/1b245f57726c98ac8fa0e3b6e308ff229aafc544
+[upgrade-guide]: https://github.com/kittoframework/kitto/wiki/Upgrading-Guide
