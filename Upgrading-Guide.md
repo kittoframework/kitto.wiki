@@ -1,6 +1,10 @@
 This document contains changes required to overcome incompatibilities
 introduced between released versions.
 
+## 0.5.0
+
+wip
+
 ## 0.3.0 -> 0.3.2
 
 ### Umbrella Apps Asset Serving on Production
