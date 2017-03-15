@@ -4,7 +4,7 @@ For the code reloading to work you need to have installed
 a file watching backend according to your platform:
 
 * Mac [fsevent](https://github.com/thibaudgg/rb-fsevent)
-* Linux [inotify](https://github.com/rvoicilas/inotify-tools/wiki)
+* Linux [inotify](https://github.com/rvoicilas/inotify-tools/wiki) (Debian/Ubuntu: inotify-tools)
 * Windows [inotify-win](https://github.com/thekid/inotify-win)
 
 
