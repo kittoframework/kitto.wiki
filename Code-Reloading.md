@@ -34,7 +34,7 @@ To disable it completely, add:
 ```
 # File: config/config.exs
 
-config :kitto, code_reload?: false
+config :kitto, reload_code?: false
 ```
 
 Assets are watched by [webpack-dev-server](https://webpack.github.io/docs/webpack-dev-
