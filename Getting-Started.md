@@ -48,6 +48,7 @@ Below you can find a series of blog posts by @davejlong to help you make your fi
 
 * [Writing Jobs](https://davejlong.com/2016/11/17/writing-jobs-for-kitto/)
 * [Writing Widgets](https://davejlong.com/2016/11/22/writing-widgets-for-kitto/)
+* [Deploying Kitto with Resin](https://zorbash.com/post/deploying-kitto-with-resin-io/)
 
 ### Open-Source Dashboards Built With Kitto
 
