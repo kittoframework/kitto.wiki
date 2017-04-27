@@ -44,7 +44,7 @@ The directory setup is:
 
 ### Further Reading
 
-Below you can find a series of blog posts by @davejlong to help you make your first steps with Kitto.
+Below you can find a series of blog posts by @davejlong and @zorbash to help you make your first steps with Kitto.
 
 * [Writing Jobs](https://davejlong.com/2016/11/17/writing-jobs-for-kitto/)
 * [Writing Widgets](https://davejlong.com/2016/11/22/writing-widgets-for-kitto/)
