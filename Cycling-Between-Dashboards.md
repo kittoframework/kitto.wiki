@@ -13,6 +13,8 @@ Cycling between dashboards `sample` and `jobs` displaying each for 10 seconds.
 
 `GET /dashboards/rotator?dashboards=sample,jobs&interval=10`
 
+Try it out: https://kitto.io/dashboards/rotator?dashboards=sample,jobs&interval=10
+
 ### Parameters
 
 `dashboards`: A comma separated list of dashboards to cycle.
