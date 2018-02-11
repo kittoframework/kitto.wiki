@@ -1,5 +1,4 @@
-In development assets are forwarded to [webpack-dev-server](https://webpack.github.io/docs/webpack-dev-
-server.html).
+In development assets are forwarded to [webpack-dev-server][webpack-dev-server].
 
 By default this server starts at `localhost:8080`. You may change the binding address using:
 
@@ -24,3 +23,6 @@ and webpack-dev-server with:
 ```bash
 npm run start
 ```
+
+[webpack-dev-server]: https://webpack.github.io/docs/webpack-dev-
+server.html
