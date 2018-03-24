@@ -33,6 +33,8 @@ More info about deploying with git: https://devcenter.heroku.com/articles/git
 ### Configure Binding Address
 
 ```elixir
+# File: config/prod.exs
+
 config :kitto,
   ip: {0, 0, 0, 0},
   port: {:system, "PORT"} # set by Heroku
