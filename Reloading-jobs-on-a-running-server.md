@@ -5,7 +5,7 @@ You can reload the source for any job on a running Kitto server without restarti
 Having started you Kitto dashboard app with:
 
 ```shell
-iex --sname kitto mix kitto.server
+iex --sname kitto -S mix kitto.server
 ```
 
 You can then start another IEx session on the same machine like:
