@@ -28,10 +28,10 @@ mix kitto.install --gist 0209a4a80cee782e5cdbe11a1e9bc393
 
 Options
 
-  • `--widget` - specifies the widget name that will be used as directory
+  * `--widget`: Specifies the widget name that will be used as directory
     name in the widgets directory. By default we use the js filename as
     directory
-  • `--gist` - The gist to download from, specified as Username/Gist or Gist
+  * `--gist`: The gist to download from, specified as Username/Gist or Gist
 
 # Generators
 
