@@ -30,6 +30,14 @@ Nodejs is required for the js/scss files to be compiled by webpack.
 heroku buildpacks:add heroku/nodejs
 ```
 
+Then you'll see:
+
+```
+Buildpack added. Next release on your-dashboard-name will use:
+  1. https://github.com/HashNuke/heroku-buildpack-elixir.git
+  2. heroku/nodejs
+```
+
 More info about deploying with git: https://devcenter.heroku.com/articles/git
 
 ### Configure Binding Address
