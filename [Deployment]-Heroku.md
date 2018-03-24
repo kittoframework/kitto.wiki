@@ -1,3 +1,10 @@
+
+# Table of Contents
+* [Create a Heroku app](#create-a-heroku-app)
+  * [Add nodejs buildpack](#add-nodejs-buildpack)
+* [Configure Binding Address](#configure-binding-address)
+* [Deploy](#deploy)
+
 You can have a look at the [demo dashboard code](https://github.com/kittoframework/demo/tree/heroku) deployed at Heroku at https://kitto.herokuapp.com
 
 A dashboard generated via `mix kitto.new <dashboard_name>` creates all files necessary to deploy to Heroku.
