@@ -50,6 +50,18 @@ config :kitto,
   port: {:system, "PORT"} # set by Heroku
 ```
 
+### Configure Assets
+
+```elixir
+# File: config/prod.exs
+
+config :kitto,
+  watch_assets?: false,
+  serve_assets: true,
+  assets_path: "priv/static"
+```
+
+
 ### Deploy
 
 ```shell
