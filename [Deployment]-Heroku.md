@@ -3,6 +3,7 @@
 * [Create a Heroku app](#create-a-heroku-app)
   * [Add nodejs buildpack](#add-nodejs-buildpack)
 * [Configure Binding Address](#configure-binding-address)
+* [Configure Assets](#configure-assets)
 * [Deploy](#deploy)
 
 You can have a look at the [demo dashboard code](https://github.com/kittoframework/demo/tree/heroku) deployed at Heroku at https://kitto.herokuapp.com
