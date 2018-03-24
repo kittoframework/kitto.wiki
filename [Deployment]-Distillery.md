@@ -2,7 +2,7 @@ Creating releases via [distillery](https://github.com/bitwalker/distillery) is s
 
 ## Instructions
 
-1. Add `{:distillery, "1.3.1"}` as a dependency in your §mix.exs§ and  run `mix deps.get`
+1. Add `{:distillery, "1.3.1"}` as a dependency in your `mix.exs` and  run `mix deps.get`
 2. Make sure you have `config :kitto, root: :otp_app§ in you `config/prod.exs`
 
 ### For Applications Generated using installer < 0.6.0
