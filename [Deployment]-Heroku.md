@@ -1,5 +1,5 @@
 
-# Table of Contents
+### Table of Contents
 * [Create a Heroku app](#create-a-heroku-app)
   * [Add nodejs buildpack](#add-nodejs-buildpack)
 * [Configure Binding Address](#configure-binding-address)
