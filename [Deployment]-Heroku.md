@@ -14,6 +14,8 @@ to manage Elixir/OTP installation, mix dependencies and compilation.
 
 ### Create a Heroku app
 
+From the root of your dashboard source code run:
+
 ```shell
 heroku create --buildpack "https://github.com/HashNuke/heroku-buildpack-elixir.git" 
 ```
