@@ -16,6 +16,8 @@ Kitto installer. Generates a scaffolding to build a new dashboard upon.
 
 See: https://github.com/kittoframework/demo
 
+To install the installer archive, see: https://github.com/kittoframework/kitto#installation
+
 # `mix kitto.server`
 
 Starts the application
