@@ -1,5 +1,15 @@
 This page serves as a reference for the Kitto command line interface.
 
+# Table of Contents
+
+   * [mix kitto.new](#mix-kittonew)
+   * [mix kitto.server](#mix-kittoserver)
+   * [mix kitto.install](#mix-kittoinstall)
+   * [Generators](#generators)
+      * [mix kitto.gen.dashboard](#mix-kittogendashboard)
+      * [mix kitto.gen.job](#mix-kittogenjob)
+      * [mix kitto.gen.widget](#mix-kittogenwidget)
+
 # `mix kitto.new`
 
 Kitto installer. Generates a scaffolding to build a new dashboard upon.
