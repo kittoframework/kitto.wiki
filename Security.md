@@ -2,7 +2,7 @@
 
 Please use the following info to privately report vulnerabilities:
 
-Contact: dimitrisplusplus<at>gmail.com  
+Contact: dimitrisplusplus`<at>`gmail.com  
 
 Encryption: [pgp_key](https://keybase.io/zorbash/pgp_keys.asc?fingerprint=b2fc1d21ead4974e9139761cd1228308112f8610)
 
