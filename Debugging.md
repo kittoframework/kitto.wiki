@@ -11,4 +11,4 @@ You have to set in your `config/config.exs`
 config :kitto, :debug, true
 ```
 
-Make sure to recompile Kitto after making changes to the config, using `mix deps.compile kitto`.
+Make sure to recompile Kitto after making changes to the config, using `mix deps.compile kitto --force`.
