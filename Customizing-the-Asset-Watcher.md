@@ -24,5 +24,4 @@ and webpack-dev-server with:
 npm run start
 ```
 
-[webpack-dev-server]: https://webpack.github.io/docs/webpack-dev-
-server.html
+[webpack-dev-server]: https://webpack.github.io/docs/webpack-dev-server.html
