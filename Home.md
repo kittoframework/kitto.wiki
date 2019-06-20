@@ -1,6 +1,6 @@
 Welcome to the Kitto wiki!
 
-If your're trying to create your first dashboard, please read [getting-started](https://github.com/kittoframework/kitto/wiki/Getting-Started).
+If you're trying to create your first dashboard, please read [getting-started](https://github.com/kittoframework/kitto/wiki/Getting-Started).
 
 Looking for additional widgets? Read: [here](https://github.com/kittoframework/kitto/wiki/Widget-and-Job-Directory).
 
