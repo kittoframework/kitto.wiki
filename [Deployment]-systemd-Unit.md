@@ -12,7 +12,7 @@ Type=simple
 User=deployer
 User=deployer
 EnvironmentFile=/etc/default/kitto
-ExecStart=/usr/local/bin/elixir --no-halt --no-compile --no-deps-check --name kitto@127.0.0.1 -S mix kitto.server
+ExecStart=/usr/bin/elixir --no-halt --no-compile --no-deps-check --name kitto@127.0.0.1 -S mix kitto.server
 WorkingDirectory=/var/www/apps/kitto
 Restart=on-failure
 
